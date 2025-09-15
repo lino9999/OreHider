@@ -1,0 +1,4 @@
+name: OreHider
+version: '1.0'
+main: com.Lino.oreHider.OreHider
+api-version: '1.21'
